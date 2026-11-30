@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | ModelLab</title>
+<meta name="description" content="ModelLab: learn Software Engineering and UML with short explanations, diagrams and a quiz.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">ModelLab</a>
+  <div class="tools">
+    <nav class="main" id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a><a href="learn.html">Learn</a><a href="uml.html">UML</a><a href="practice.html">Practice</a><a href="about.html">About</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
+    <button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </div>
+</div></header>
+
+<main id="main" class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Understand Software Engineering. <span class="grad">Visualize Every Model.</span></h1>
+      <p>Short explanations, clear UML diagrams and a ten-question quiz for university students. No sign-up, no clutter.</p>
+      <div class="btns">
+        <a class="btn primary" href="learn.html">Start Learning</a>
+        <a class="btn ghost" href="uml.html">Explore UML</a>
+      </div>
+    </div>
+    <figure class="figure">
+      <svg viewBox="0 0 420 250" role="img" aria-label="Sequence diagram of a login">
+        <defs><marker id="ah1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="d-solid"/></marker></defs>
+        <rect class="d-fill" x="20" y="10" width="90" height="30" rx="6"/><text class="d-text" x="65" y="30" text-anchor="middle">User</text>
+        <rect class="d-fill" x="165" y="10" width="90" height="30" rx="6"/><text class="d-text" x="210" y="30" text-anchor="middle">App</text>
+        <rect class="d-fill" x="310" y="10" width="90" height="30" rx="6"/><text class="d-text" x="355" y="30" text-anchor="middle">Database</text>
+        <line class="d-dash" x1="65" y1="40" x2="65" y2="235"/>
+        <line class="d-dash" x1="210" y1="40" x2="210" y2="235"/>
+        <line class="d-dash" x1="355" y1="40" x2="355" y2="235"/>
+        <line class="d-line" x1="65" y1="80" x2="208" y2="80" marker-end="url(#ah1)"/><text class="d-small" x="137" y="73" text-anchor="middle">login()</text>
+        <line class="d-line" x1="210" y1="120" x2="353" y2="120" marker-end="url(#ah1)"/><text class="d-small" x="282" y="113" text-anchor="middle">findUser()</text>
+        <line class="d-dash" x1="355" y1="158" x2="212" y2="158" marker-end="url(#ah1)"/><text class="d-small" x="283" y="151" text-anchor="middle">user data</text>
+        <line class="d-dash" x1="210" y1="198" x2="67" y2="198" marker-end="url(#ah1)"/><text class="d-small" x="138" y="191" text-anchor="middle">welcome</text>
+      </svg>
+      <figcaption>A sequence diagram, one of four UML diagrams you will learn.</figcaption>
+    </figure>
+  </div>
+
+  <section>
+    <h2>Featured topics</h2>
+    <div class="grid">
+      <a class="card" href="learn.html#sdlc"><span class="tag">Topic</span><h3>SDLC</h3><p>The stages every software project goes through.</p></a>
+      <a class="card" href="learn.html#agile"><span class="tag">Topic</span><h3>Agile Methodology</h3><p>Build in short cycles and adapt to feedback.</p></a>
+      <a class="card" href="learn.html#scrum"><span class="tag">Topic</span><h3>Scrum Framework</h3><p>Roles, sprints and meetings explained simply.</p></a>
+      <a class="card" href="learn.html#testing"><span class="tag">Topic</span><h3>Software Testing</h3><p>Levels and types of testing with examples.</p></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Four diagrams, one idea each</h2>
+    <div class="grid">
+      <a class="card" href="uml.html#usecase"><span class="tag">UML</span><h3>Use Case</h3><p>What users can do with the system.</p></a>
+      <a class="card" href="uml.html#class"><span class="tag">UML</span><h3>Class</h3><p>The structure of the code.</p></a>
+      <a class="card" href="uml.html#sequence"><span class="tag">UML</span><h3>Sequence</h3><p>Messages in time order.</p></a>
+      <a class="card" href="uml.html#activity"><span class="tag">UML</span><h3>Activity</h3><p>Workflows and decisions.</p></a>
+    </div>
+  </section>
+
+  <p class="cta">Ready to check yourself? <a href="practice.html">Take the quiz</a>.</p>
+</main>
+
+<footer class="site"><div class="wrap">ModelLab is a free study aid for Software Engineering and UML. <a href="about.html">About the project</a></div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

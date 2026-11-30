@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn | ModelLab</title>
+<meta name="description" content="Short explanations of SDLC, Agile, Scrum and Software Testing.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">ModelLab</a>
+  <div class="tools">
+    <nav class="main" id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a><a href="learn.html">Learn</a><a href="uml.html">UML</a><a href="practice.html">Practice</a><a href="about.html">About</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
+    <button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </div>
+</div></header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <h1>Learn Software Engineering</h1>
+    <p>Four core ideas, explained in plain words.</p>
+    <div class="toc"><a href="#sdlc">SDLC</a><a href="#agile">Agile</a><a href="#scrum">Scrum</a><a href="#testing">Testing</a></div>
+  </div>
+
+  <article class="topic" id="sdlc">
+    <span class="tag">Topic 1</span>
+    <h2>SDLC: Software Development Life Cycle</h2>
+    <p>The SDLC is the set of stages a team follows to turn an idea into working software and keep it running.</p>
+    <ol>
+      <li><strong>Requirement analysis:</strong> find out what the users need.</li>
+      <li><strong>Design:</strong> plan the architecture, data and screens.</li>
+      <li><strong>Implementation:</strong> write the code.</li>
+      <li><strong>Testing:</strong> find and fix defects.</li>
+      <li><strong>Deployment:</strong> release the product to users.</li>
+      <li><strong>Maintenance:</strong> fix bugs and add improvements over time.</li>
+    </ol>
+    <div class="note"><strong>Common models:</strong> Waterfall (each phase finishes before the next), Iterative, Spiral and Agile.</div>
+  </article>
+
+  <article class="topic" id="agile">
+    <span class="tag">Topic 2</span>
+    <h2>Agile Methodology</h2>
+    <p>Agile builds software in small, working increments. The team talks to the customer often and changes direction when needs change.</p>
+    <ul>
+      <li>Individuals and interactions over processes and tools.</li>
+      <li>Working software over heavy documentation.</li>
+      <li>Customer collaboration over contract negotiation.</li>
+      <li>Responding to change over following a fixed plan.</li>
+    </ul>
+    <table>
+      <tr><th></th><th>Waterfall</th><th>Agile</th></tr>
+      <tr><td>Delivery</td><td>One big release</td><td>Frequent small releases</td></tr>
+      <tr><td>Change</td><td>Hard and costly</td><td>Expected and welcomed</td></tr>
+      <tr><td>Feedback</td><td>At the end</td><td>Every iteration</td></tr>
+    </table>
+  </article>
+
+  <article class="topic" id="scrum">
+    <span class="tag">Topic 3</span>
+    <h2>Scrum Framework</h2>
+    <p>Scrum is the most popular Agile framework. Work happens in fixed-length <strong>Sprints</strong> (usually 1 to 4 weeks).</p>
+    <table>
+      <tr><th>Roles</th><th>What they do</th></tr>
+      <tr><td>Product Owner</td><td>Decides what to build and orders the backlog.</td></tr>
+      <tr><td>Scrum Master</td><td>Helps the team follow Scrum and removes blockers.</td></tr>
+      <tr><td>Developers</td><td>Build the product increment.</td></tr>
+    </table>
+    <p><strong>Events:</strong> Sprint Planning, Daily Scrum (15 minutes), Sprint Review and Sprint Retrospective.</p>
+    <p><strong>Artifacts:</strong> Product Backlog, Sprint Backlog and the Increment.</p>
+  </article>
+
+  <article class="topic" id="testing">
+    <span class="tag">Topic 4</span>
+    <h2>Software Testing</h2>
+    <p>Testing checks that the software does what it should and finds defects before users do.</p>
+    <table>
+      <tr><th>Level</th><th>Checks</th><th>Example</th></tr>
+      <tr><td>Unit</td><td>One function or class</td><td>A tax calculation function</td></tr>
+      <tr><td>Integration</td><td>Modules working together</td><td>Login module and database</td></tr>
+      <tr><td>System</td><td>The whole application</td><td>Full shopping flow</td></tr>
+      <tr><td>Acceptance</td><td>Meets user needs</td><td>Customer signs off</td></tr>
+    </table>
+    <div class="note"><strong>Black-box</strong> testing looks only at inputs and outputs. <strong>White-box</strong> testing looks at the internal code paths.</div>
+  </article>
+
+  <p class="cta">Done reading? <a href="practice.html">Test yourself with the quiz</a>.</p>
+</main>
+
+<footer class="site"><div class="wrap">ModelLab is a free study aid for Software Engineering and UML. <a href="about.html">About the project</a></div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
